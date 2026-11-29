@@ -52,6 +52,7 @@ The curated list of resources for research and learning about stock trading and 
 ## Stock Screener
 - [CNBC Stock Screener](https://www.cnbc.com/pro-stock-screener/) - US stock screener, part of the CNBC PRO subscription.
 - [Finviz](https://finviz.com) - Free stock screener with financial visualizations.
+- [InvestMuse Screener](https://investmuse.io/screener/) - Free screener for 1,400+ stocks, crypto, FX and commodities with a nightly multi-factor score, Piotroski, Altman Z and an AI filter written in plain words.
 - [MarketBeat Stock Screener](https://www.marketbeat.com/stock-screener/) - US stock market screener that allows filtering stocks by market cap, sector, industry, and more.
 - [Simply Wall St Stock Screener](https://simplywall.st/features/stock-screener) - Global stock screener that allows filtering stocks by market cap, sector, industry, and more.
 - [Stockopedia](https://www.stockopedia.com) - Stock screener and research platform for UK, European, and international markets that scores every stock from 0 to 100 on quality, value, and momentum (StockRanks).
