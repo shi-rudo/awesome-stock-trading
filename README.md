@@ -117,6 +117,7 @@ The curated list of resources for research and learning about stock trading and 
 - [Morningstar Developer](https://developer.morningstar.com) - APIs for Morningstar investment data, research, and ratings.
 - [Nasdaq Data Link](https://data.nasdaq.com) - Financial, economic, and alternative datasets from Nasdaq (formerly Quandl).
 - [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) - Free official JSON APIs from the U.S. SEC for company filing histories and XBRL financial statement data, no API key required.
+- [SEC EDGAR Filings 10-K & 8-K MCP](https://github.com/theluckystrike/sec-edgar-filings-10k-8k-mcp) - Open-source Model Context Protocol (MCP) server querying official SEC `data.sec.gov` APIs for 10-K, 10-Q, and 8-K filings, Form 4 insider trades, and US-GAAP XBRL financials with zero API keys.
 
 ## Knowledge
 - [Berkshire Hathaway Shareholder Letters](https://www.berkshirehathaway.com/letters/letters.html) - Warren Buffett's annual letters to Berkshire Hathaway shareholders, freely available on the company website, covering investment strategy, capital allocation, and corporate culture.
