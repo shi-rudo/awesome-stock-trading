@@ -92,6 +92,7 @@ The curated list of resources for research and learning about stock trading and 
 - [QuantConnect](https://www.quantconnect.com) - Algorithmic trading platform that provides backtesting, live trading, and research tools for stocks, forex, and cryptocurrencies.
 - [TrendSpider](https://trendspider.com) - Charting and strategy-testing platform offering no-code backtesting of technical trading strategies on stocks and other markets.
 - [Wealth-Lab](https://www.wealth-lab.com) - Strategy development and portfolio backtesting platform for stocks and futures, supporting no-code building blocks and C# strategies.
+- [Strata](https://stratatester.com/?src=ast) - Free web tester for MetaTrader 5 strategies on index, forex and gold CFDs: runs rules or .mq5 experts on real broker bid/ask ticks with out-of-sample and Monte Carlo checks, and grades trade histories A-F.
 
 ## Stock Picks
 - [Alpha Picks](https://seekingalpha.com/alpha-picks/) - Alpha Picks gives you two top stock picks each month, sifted from Seeking Alpha analysis of thousands of stocks.
