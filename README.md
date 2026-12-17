@@ -27,6 +27,7 @@ The curated list of resources for research and learning about stock trading and 
 - [Alpha Spread](https://alphaspread.com) - Provides data and tools for quantitative research and stock valuation.
 - [Barchart](https://www.barchart.com) - Offers market data, analysis, and tools for commodity, stock, and forex traders.
 - [Capitol Trades](https://www.capitoltrades.com) - Tracks stock trades disclosed by US politicians.
+- [Chief Index](https://chiefindex.com) - Open database of 9,097 public companies and 37,784 SEC-sourced CEO tenures with tenure returns, GAAP ROIC, pay ratios, an [embeddable CEO scorecard](https://chiefindex.com/tools/ceo-scorecard), and [CC BY 4.0 benchmark CSVs](https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks).
 - [Chartmill](https://chartmill.com) - ChartMill is a stock screening and analysis platform.
 - [Danelfin](https://danelfin.com) - Provides AI-powered stock research and picking tools.
 - [Finbox](https://finbox.com) - Offers tools for financial analysis, valuation, and screening of stocks.
