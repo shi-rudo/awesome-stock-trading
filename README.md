@@ -34,6 +34,7 @@ The curated list of resources for research and learning about stock trading and 
 - [MarketBeat](https://www.marketbeat.com) - Provides stock research, ratings, and news for individual investors.
 - [MarketScreener](https://www.marketscreener.com) - Offers stock market quotes, news, analysis, and screening tools.
 - [Morningstar](https://www.morningstar.com) - Provides investment research, ratings, and tools for stocks, mutual funds, and ETFs.
+- [Rajat Finance](https://www.sphpnp.com) - Free, open-source research site for Indian (NSE/BSE) stocks with financials, shareholding, IPOs, F&O data and FII/DII flows, no login.
 - [SEC EDGAR Full-Text Search](https://www.sec.gov/edgar/search/) - Official SEC search for company filings such as 10-K, 10-Q, 8-K, and proxy statements, with full-text search of filings since 2001.
 - [Seeking Alpha](https://seekingalpha.com) - Offers market news and analysis, portfolio management tools, and investment ideas from contributors.
 - [Simply Wall St](https://simplywall.st/) - Simply Wall St. has a unique pictorial approach to quickly and effectively cut through the massive amounts of data to narrow to a select few candidates.
