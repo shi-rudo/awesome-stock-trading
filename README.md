@@ -106,6 +106,7 @@ The curated list of resources for research and learning about stock trading and 
 
 ## Stock APIs
 - [Adanos Sentiment API](https://adanos.org/) - Sentiment API aggregating Reddit, X, financial news, and Polymarket data for US stocks and crypto.
+- [AI K-Stock Data](https://aikstockdata.com/) - Free API and remote MCP server for Korean stock data (KOSPI/KOSDAQ/KONEX confirmed closes, DART disclosures, earnings), no API key required.
 - [Alpha Vantage](https://www.alphavantage.co/) - Alpha Vantage offers free APIs for realtime and historical stock data, forex, and cryptocurrency data.
 - [EODHD](https://eodhd.com) - EODHD offers APIs for real-time and historical stock data, fundamentals, forex, and cryptocurrency data.
 - [Financial Modeling Prep](https://site.financialmodelingprep.com/) - Financial Modeling Prep API provides real time stock price, company financial statements, major index prices, stock historical data, forex real time rate and cryptocurrencies.
