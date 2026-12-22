@@ -56,6 +56,7 @@ The curated list of resources for research and learning about stock trading and 
 - [Simply Wall St Stock Screener](https://simplywall.st/features/stock-screener) - Global stock screener that allows filtering stocks by market cap, sector, industry, and more.
 - [Stockopedia](https://www.stockopedia.com) - Stock screener and research platform for UK, European, and international markets that scores every stock from 0 to 100 on quality, value, and momentum (StockRanks).
 - [TipRanks Stock Screener](https://www.tipranks.com/screener) - International stock market screener that allows filtering stocks by market cap, sector, industry, and more.
+- [US Stock RS VCP Radar](https://github.com/farapril/-us-stock-rs-vcp-radar-) - Free open-source (MIT) Python screener for Mark Minervini Trend Template, VCP, Relative Strength ranking, and QQQ/SPY 200-SMA regime filter.
 - [WallStreetZen Stock Screener](https://www.wallstreetzen.com/stock-screener) - Free US stock market screener that allows filtering stocks by market cap, sector, industry, and more.
 - [Zacks Stock Screener](https://www.zacks.com/screening/stock-screener) - US stock market screener that allows filtering stocks by market cap, sector, industry, and more.
 
