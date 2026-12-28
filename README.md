@@ -90,6 +90,7 @@ The curated list of resources for research and learning about stock trading and 
 
 ## Strategy Backtesting
 - [QuantConnect](https://www.quantconnect.com) - Algorithmic trading platform that provides backtesting, live trading, and research tools for stocks, forex, and cryptocurrencies.
+- [Sidechair](https://sidechair.trading/?ref=dir-awesome-stock-trading) - Browser charting platform that runs Pine Script v5 and v6, backtests strategies with commission and slippage, and includes an AI tutor. Free plan.
 - [TrendSpider](https://trendspider.com) - Charting and strategy-testing platform offering no-code backtesting of technical trading strategies on stocks and other markets.
 - [Wealth-Lab](https://www.wealth-lab.com) - Strategy development and portfolio backtesting platform for stocks and futures, supporting no-code building blocks and C# strategies.
 
