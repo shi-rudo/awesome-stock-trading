@@ -38,6 +38,7 @@ The curated list of resources for research and learning about stock trading and 
 - [Seeking Alpha](https://seekingalpha.com) - Offers market news and analysis, portfolio management tools, and investment ideas from contributors.
 - [Simply Wall St](https://simplywall.st/) - Simply Wall St. has a unique pictorial approach to quickly and effectively cut through the massive amounts of data to narrow to a select few candidates.
 - [TipRanks](https://www.tipranks.com) - Provides ratings and analysis of stocks and financial experts based on their historical performance.
+- [ValuEdge](https://valuedge.app) - Investment research in Claude/ChatGPT via MCP: fair value vs price with transparent DCF/multiples assumptions, screening, dividends and portfolio analytics. Free tier; educational research, not investment advice.
 - [WallStreetZen](https://www.wallstreetzen.com) - Offers stock screening, quantitative Zen Ratings, and analyst forecast tracking.
 - [Zacks](https://www.zacks.com) - Provides research, analysis, and ratings for stocks and funds based on quantitative models and fundamental data.
 
