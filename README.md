@@ -28,6 +28,7 @@ The curated list of resources for research and learning about stock trading and 
 - [Barchart](https://www.barchart.com) - Offers market data, analysis, and tools for commodity, stock, and forex traders.
 - [Capitol Trades](https://www.capitoltrades.com) - Tracks stock trades disclosed by US politicians.
 - [Chartmill](https://chartmill.com) - ChartMill is a stock screening and analysis platform.
+- [Chrade](https://chrade.com/) - AI research chat for US public companies that answers questions with citations to SEC filings and shows the passage behind each claim.
 - [Danelfin](https://danelfin.com) - Provides AI-powered stock research and picking tools.
 - [Finbox](https://finbox.com) - Offers tools for financial analysis, valuation, and screening of stocks.
 - [Koyfin](https://www.koyfin.com) - Market data and analytics platform with customizable dashboards, charts, fundamentals, and screening across stocks, ETFs, and macro data.
