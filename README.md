@@ -29,6 +29,7 @@ The curated list of resources for research and learning about stock trading and 
 - [Capitol Trades](https://www.capitoltrades.com) - Tracks stock trades disclosed by US politicians.
 - [Chartmill](https://chartmill.com) - ChartMill is a stock screening and analysis platform.
 - [Danelfin](https://danelfin.com) - Provides AI-powered stock research and picking tools.
+- [FatPitches](https://fatpitches.com) - Value investing research with owner-earnings valuations, superinvestor 13F portfolios, a daily quiz that maps your circle of competence, and an MCP server with Claude and ChatGPT plugins.
 - [Finbox](https://finbox.com) - Offers tools for financial analysis, valuation, and screening of stocks.
 - [Koyfin](https://www.koyfin.com) - Market data and analytics platform with customizable dashboards, charts, fundamentals, and screening across stocks, ETFs, and macro data.
 - [MarketBeat](https://www.marketbeat.com) - Provides stock research, ratings, and news for individual investors.
